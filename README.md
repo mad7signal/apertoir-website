@@ -57,3 +57,7 @@ Operationeel: beoordeel maandelijks inzendingen, Gmail-kopieën en eventuele exp
 ## Websitefeedback — integratie 29 november 2026
 
 Gebruiker bevestigt live smoketest van het gepubliceerde Tally-formulier en zichtbare privacyversie 1.8. Nieuwe route `/feedback/`, links in hoofdnavigatie, homepage en footer. Lokale `assets/feedback.js` maakt pas na expliciete klik een Tally-iframe aan. Geen externe widgetscript, geen automatische forwarding van queryparameters; iframe referrer policy no-referrer. Directe formulierlink en e-mailalternatief blijven beschikbaar zonder JavaScript of bij geblokkeerde iframe. De iframe heeft eigen scrollruimte; Tally behoudt eigen lichte formulierhuisstijl, ook bij donkere site. Privacy 1.8 verduidelijkt nu dat verwerking pas bij openen/laden plaatsvindt. Directe live test is door gebruiker bevestigd; embedded flow, mobiele layout, toetsenbord, netwerk/cookies vóór en na laden en terugkeerlink nog te controleren. Verwijder QA-inzendingen en mailkopieën na verificatie. Geen wijziging aan app, Supabase, Play-tracks, domein of Tally-instellingen.
+
+### Vereenvoudiging feedbackpagina — 29 november 2026
+
+Op verzoek van de gebruiker is de zichtbare link ‘Open directly in Tally’ verwijderd. Eén primaire laadknop blijft over; e-mail is het alternatief, ook zonder JavaScript. De eerder beschreven directe formulierlink blijft bestaan bij Tally zelf, maar wordt niet meer aangeboden op de feedbackpagina. Geen wijziging van de formulier-ID, iframe-laadlogica, privacyverwerking of app. Live hercontrole volgt.
