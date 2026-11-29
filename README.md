@@ -3,7 +3,7 @@ Website voor apertoir: appinformatie, downloadlinks en privacyverklaring.
 
 ## Bestanden
 
-- `index.html`: landingspagina. Storelinks worden pas toegevoegd als de echte vermeldingen bestaan.
+- `index.html`: Engelstalige landingspagina voor conceptgericht leren, vier methodestappen, Guest Mode en de bestaande Google Play Closed Alpha-links. Geen openbare productierelease.
 - `privacy/index.html`: privacyverklaring versie 1.4, Nederlands en Engels, voor Free en de voorbereiding van de Play-release. Bevestigd: Mark Amante, Supabase Free in Ierland, Resend Free, maximaal 12 maanden voor feedback en supportmails. De tekst onderscheidt test- en productieadvertenties en beschrijft de lokale leeftijdskeuze bij account aanmaken/inloggen (gastgebruik zonder leeftijd blijft mogelijk), aangepaste Google-behandeling voor 13–15 en 16–17 jaar, UMP en heropenbare privacykeuzes waar Google dit vereist. Bij een publieke advertentierelease moet deze paragraaf aansluiten op de dan werkende toestemmingsflow.
 - `assets/style.css` en `assets/icon.png`: lokale stijlen en bestaand K2-appicoon. Het naamlogo naast het icoon volgt `ApertoirWordmark` uit de app: Outfit 500, gedraaide e en gouden i met schuin streepje. Ook de voettekst gebruikt het naamlogo.
 - `assets/fonts/`: hetzelfde lokale Outfit-lettertype als in de app, met bijbehorende SIL Open Font License. Geen externe fontaanvraag.
@@ -43,3 +43,7 @@ De reproduceerbare capture-tool en QA-rapporten staan in de private projectrepos
 ## Standaardtaal
 
 De homepage en alle zes appafbeeldingen zijn vanaf 8 november 2026 standaard Engels, inclusief fictieve titels en notities, navigatie, alternatieve teksten en themakeuze. De app-taal van bezoekers wordt hierdoor niet gewijzigd. `/privacy/` opent met de bestaande Engelse verklaring; Nederlands blijft bereikbaar via `#nederlands`. Bestaande Nederlandse fragmentlinks blijven geldig. Privacyversie 1.5 verduidelijkt ook de bestaande gasttoegang en de huidige Free-wisroute op S16; geen wijziging van gegevensverwerking.
+
+## Conceptgerichte homepage — 29 november 2026
+
+De homepage positioneert apertoir als learning companion voor concept-based learning, geïnspireerd door de Feynman-techniek. Vier V3-stappen, concepten met optionele delen/bronnen, gastquiz (één concept, één vraag), collectie-export/import, gastfeedback en de drie gesloten-testlinks. De oude onderwerp- en quizscreens zijn uit de zichtbare galerij gehaald; de twee resterende echte screenshots zijn expliciet gelabeld als eerdere Free-build. Nieuwe echte V3-captures moeten nog vanuit Flutter worden gegenereerd en gevalideerd. Privacy 1.7 corrigeert specifiek gastfeedback, afzonderlijke anonieme Supabase Auth-identiteit, conceptgegevens, export en advertentieconfiguratie van de gesloten test. Geen volledige privacy-/backend-audit; bewaartermijn gastauth-identiteiten en werkelijke netwerkverwerking nog afzonderlijk controleren. Geen wijzigingen aan app, domein, CNAME, thema-JavaScript of storetracks.
