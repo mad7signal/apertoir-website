@@ -27,7 +27,7 @@ Officiële uitleg: [publicatiebron](https://docs.github.com/en/pages/getting-sta
 - Advertentieparagraaf afstemmen op de uiteindelijke build; UMP en heropenbare privacykeuzes zijn ingebouwd in de Free-testbuild; volledige toestelvalidatie en productieconfiguratie blijven afzonderlijke releasevoorwaarden. Geen claims over verleende toestemming afleiden uit deze verklaring.
 - Nederlandse en Engelse tekst samen bijwerken. Versie 1.2 bevat geen conceptlabel of noindex; dit is geen claim van Play-goedkeuring of technische releasegereedheid.
 - Pagina anoniem via HTTPS controleren. Werkende privacy-URL invullen in AdMob en later Play Console; in-app tekst synchroon houden.
-- App-ads.txt met de exacte regel uit AdMob toevoegen wanneer de ontwikkelaarswebsite wordt gekoppeld. Nog niet opgenomen of geverifieerd.
+- `app-ads.txt` bevat de door de gebruiker uit AdMob overgenomen exacte publisherregel, met publisher-ID die overeenkomt met de Android-appconfiguratie. Controleer na expliciet goedgekeurde publicatie `https://apertoir.nl/app-ads.txt`, de ontwikkelaarswebsite/storekoppeling en de verificatie-/beoordelingsstatus in AdMob. Het bestand alleen bewijst nog geen appverificatie of volledige advertentieweergave.
 - Echte Google Play-link toevoegen bij beschikbaarheid; App Store-link pas na iOS-publicatie. Geen fictieve downloadknoppen.
 
 De appbroncode, databasebestanden, API-sleutels, testlogs en privéjournalen horen niet in deze openbare repository.
