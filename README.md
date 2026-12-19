@@ -34,7 +34,7 @@ De appbroncode, databasebestanden, API-sleutels, testlogs en privéjournalen hor
 
 ## Appschermen op de homepage
 
-De sectie ‘A look inside apertoir’ toont de echte Free-interface voor leesritme, braindump en quiz. De zes PNG’s in `assets/screens/` zijn rechtstreeks gerenderd uit de Flutter-widgets met de eigen Outfit-font en uitsluitend fictieve voorbeeldinhoud, op 780 × 1688 pixels. Er zijn geen screenshots met accountgegevens of persoonlijke notities gebruikt. De website zet de beelden in een telefoonframe; de scherminhoud zelf is niet grafisch nagebouwd.
+De sectie ‘A look inside apertoir’ toont zes schermen van Free 0.2.7 (S01, S02, S09, S11, S26, S14), in licht en donker. De twaalf WebP-beelden in `assets/screens/` zijn aangeleverde weergaven van de originele 780 × 1688 Flutter-widgetcaptures met fictieve leerinhoud en voorbeeldfeedback. Geen appaccountgegevens, persoonlijke notities, echte AI-aanvraag of microfoonopname. De oude PNG’s blijven als historie behouden, maar zijn niet meer zichtbaar in de galerij.
 
 Lichte en donkere beelden volgen de bestaande themakeuze. Een klik opent een toegankelijke vergroting; Escape of Sluiten sluit deze en geeft focus terug. Zonder JavaScript opent de afbeeldingslink rechtstreeks. De beelden worden vertraagd geladen en hebben vaste afmetingen en beschrijvende alternatieve tekst. De tekst vermeldt dat het ontwikkelschermen met voorbeeldinhoud zijn.
 
@@ -42,11 +42,11 @@ De reproduceerbare capture-tool en QA-rapporten staan in de private projectrepos
 
 ## Standaardtaal
 
-De homepage en alle zes appafbeeldingen zijn vanaf 8 november 2026 standaard Engels, inclusief fictieve titels en notities, navigatie, alternatieve teksten en themakeuze. De app-taal van bezoekers wordt hierdoor niet gewijzigd. `/privacy/` opent met de bestaande Engelse verklaring; Nederlands blijft bereikbaar via `#nederlands`. Bestaande Nederlandse fragmentlinks blijven geldig. Privacyversie 1.5 verduidelijkt ook de bestaande gasttoegang en de huidige Free-wisroute op S16; geen wijziging van gegevensverwerking.
+De homepage en appafbeeldingen zijn standaard Engels, inclusief fictieve titels en notities, navigatie, alternatieve teksten en themakeuze. De app-taal van bezoekers wordt hierdoor niet gewijzigd. `/privacy/` opent met de bestaande Engelse verklaring; Nederlands blijft bereikbaar via `#nederlands`. Bestaande Nederlandse fragmentlinks blijven geldig. Privacyversie 1.5 verduidelijkt ook de bestaande gasttoegang en de huidige Free-wisroute op S16; geen wijziging van gegevensverwerking.
 
 ## Conceptgerichte homepage — 29 november 2026
 
-De homepage positioneert apertoir als learning companion voor concept-based learning, geïnspireerd door de Feynman-techniek. Vier V3-stappen, concepten met optionele delen/bronnen, gastquiz (één concept, één vraag), collectie-export/import, gastfeedback en de drie gesloten-testlinks. De oude onderwerp- en quizscreens zijn uit de zichtbare galerij gehaald; de twee resterende echte screenshots zijn expliciet gelabeld als eerdere Free-build. Nieuwe echte V3-captures moeten nog vanuit Flutter worden gegenereerd en gevalideerd. Privacy 1.7 corrigeert specifiek gastfeedback, afzonderlijke anonieme Supabase Auth-identiteit, conceptgegevens, export en advertentieconfiguratie van de gesloten test. Geen volledige privacy-/backend-audit; bewaartermijn gastauth-identiteiten en werkelijke netwerkverwerking nog afzonderlijk controleren. Geen wijzigingen aan app, domein, CNAME, thema-JavaScript of storetracks.
+De homepage positioneert apertoir als learning companion voor concept-based learning, geïnspireerd door de Feynman-techniek. Vier V3-stappen, concepten met optionele delen/bronnen, gastquiz (één concept, één vraag), collectie-export/import, gastfeedback en de drie gesloten-testlinks. De oude onderwerp- en quizscreens zijn uit de zichtbare galerij gehaald; de twee resterende echte screenshots zijn expliciet gelabeld als eerdere Free-build. Op dat moment moesten echte V3-captures nog vanuit Flutter worden gegenereerd en gevalideerd (zie update 20 december). Privacy 1.7 corrigeert specifiek gastfeedback, afzonderlijke anonieme Supabase Auth-identiteit, conceptgegevens, export en advertentieconfiguratie van de gesloten test. Geen volledige privacy-/backend-audit; bewaartermijn gastauth-identiteiten en werkelijke netwerkverwerking nog afzonderlijk controleren. Geen wijzigingen aan app, domein, CNAME, thema-JavaScript of storetracks.
 
 ## Websitefeedback — privacy 1.8 (29 november 2026)
 
@@ -61,3 +61,7 @@ Gebruiker bevestigt live smoketest van het gepubliceerde Tally-formulier en zich
 ### Vereenvoudiging feedbackpagina — 29 november 2026
 
 Op verzoek van de gebruiker is de zichtbare link ‘Open directly in Tally’ verwijderd. Eén primaire laadknop blijft over; e-mail is het alternatief, ook zonder JavaScript. De eerder beschreven directe formulierlink blijft bestaan bij Tally zelf, maar wordt niet meer aangeboden op de feedbackpagina. Geen wijziging van de formulier-ID, iframe-laadlogica, privacyverwerking of app. Live hercontrole volgt.
+
+## Websitevernieuwing 20 december 2026
+
+Zes V3-schermen in drie kolommen op desktop, twee op tablet en één op mobiel. Bestaande themakeuze, vergroting, privacy 1.9, app-ads.txt en gesloten-testlinks behouden; productietoegang is verleend maar de publieke apprelease is nog niet live. De tekst verduidelijkt optionele spraakinput en de handmatige AI-feedbackroute.
