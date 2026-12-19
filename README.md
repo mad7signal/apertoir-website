@@ -3,7 +3,7 @@ Website voor apertoir: appinformatie, downloadlinks en privacyverklaring.
 
 ## Bestanden
 
-- `index.html`: Engelstalige landingspagina voor conceptgericht leren, vier methodestappen, Guest Mode en de bestaande Google Play Closed Alpha-links. Geen openbare productierelease.
+- `index.html`: Engelstalige landingspagina voor conceptgericht leren, vier methodestappen, Guest Mode en één Google Play-storelink met vermelding dat de openbare productierelease wordt voorbereid. Geen openbare productierelease.
 - `privacy/index.html`: privacyverklaring versie 1.9, Nederlands en Engels, afgestemd op Free Closed Alpha 0.2.7 en het websitefeedbackformulier. Bevestigd: Mark Amante, Supabase Free in Ierland, Resend Free, maximaal 12 maanden voor feedback en supportmails. De tekst onderscheidt test- en productieadvertenties en beschrijft de lokale leeftijdskeuze bij account aanmaken/inloggen (gastgebruik zonder leeftijd blijft mogelijk), aangepaste Google-behandeling voor 13–15 en 16–17 jaar, UMP en heropenbare privacykeuzes waar Google dit vereist. De tekst beschrijft ook de twee V3-advertentieroutes (quiz en S26), de handmatige AI-feedbackgegevens en de optionele spraakherkenning met expliciete toestemming voor systeemspraak per poging. Live AdMob- en Play-declaraties, providerverwerking en publicatie blijven aparte controles.
 - `assets/style.css` en `assets/icon.png`: lokale stijlen en bestaand K2-appicoon. Het naamlogo naast het icoon volgt `ApertoirWordmark` uit de app: Outfit 500, gedraaide e en gouden i met schuin streepje. Ook de voettekst gebruikt het naamlogo.
 - `assets/fonts/`: hetzelfde lokale Outfit-lettertype als in de app, met bijbehorende SIL Open Font License. Geen externe fontaanvraag.
@@ -65,3 +65,7 @@ Op verzoek van de gebruiker is de zichtbare link ‘Open directly in Tally’ ve
 ## Websitevernieuwing 20 december 2026
 
 Zes V3-schermen in drie kolommen op desktop, twee op tablet en één op mobiel. Bestaande themakeuze, vergroting, privacy 1.9, app-ads.txt en gesloten-testlinks behouden; productietoegang is verleend maar de publieke apprelease is nog niet live. De tekst verduidelijkt optionele spraakinput en de handmatige AI-feedbackroute.
+
+### Beschikbaarheid — productievoorbereiding 20 december 2026
+
+Op verzoek van gebruiker zijn de Google Groups- en closed-testaanmeldlinks en de iOS-vermelding uit de homepage verwijderd. Eén Google Play-storelink (`nl.apertoir.free`); de site vermeldt expliciet dat de publieke download nog niet beschikbaar is en de listing tot lancering beperkt toegankelijk kan zijn. Ook hero en feedbacktekst afgestemd. Privacyverklaring, app-ads.txt, testtracks en appcode ongewijzigd.
