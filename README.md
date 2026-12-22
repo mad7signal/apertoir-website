@@ -3,8 +3,8 @@ Website voor apertoir: appinformatie, downloadlinks en privacyverklaring.
 
 ## Bestanden
 
-- `index.html`: Engelstalige landingspagina voor conceptgericht leren, vier methodestappen, Guest Mode en één Google Play-storelink met vermelding dat de openbare productierelease wordt voorbereid. Geen openbare productierelease.
-- `privacy/index.html`: privacyverklaring versie 1.9, Nederlands en Engels, afgestemd op Free Closed Alpha 0.2.7 en het websitefeedbackformulier. Bevestigd: Mark Amante, Supabase Free in Ierland, Resend Free, maximaal 12 maanden voor feedback en supportmails. De tekst onderscheidt test- en productieadvertenties en beschrijft de lokale leeftijdskeuze bij account aanmaken/inloggen (gastgebruik zonder leeftijd blijft mogelijk), aangepaste Google-behandeling voor 13–15 en 16–17 jaar, UMP en heropenbare privacykeuzes waar Google dit vereist. De tekst beschrijft ook de twee V3-advertentieroutes (quiz en S26), de handmatige AI-feedbackgegevens en de optionele spraakherkenning met expliciete toestemming voor systeemspraak per poging. Live AdMob- en Play-declaraties, providerverwerking en publicatie blijven aparte controles.
+- `index.html`: Engelstalige landingspagina voor conceptgericht leren, vier methodestappen, Guest Mode en één Google Play-storelink en vermelding dat de Android-app openbaar beschikbaar is. De gastproef omvat één leesmoment en één quiz.
+- `privacy/index.html`: privacyverklaring versie 2.0, Nederlands en Engels, met de publieke Free-release en gastproef en het websitefeedbackformulier. Bevestigd: Mark Amante, Supabase Free in Ierland, Resend Free, maximaal 12 maanden voor feedback en supportmails. De tekst onderscheidt test- en productieadvertenties en beschrijft de lokale leeftijdskeuze bij account aanmaken/inloggen (gastgebruik zonder leeftijd blijft mogelijk), aangepaste Google-behandeling voor 13–15 en 16–17 jaar, UMP en heropenbare privacykeuzes waar Google dit vereist. De tekst beschrijft ook de twee V3-advertentieroutes (quiz en S26), de handmatige AI-feedbackgegevens en de optionele spraakherkenning met expliciete toestemming voor systeemspraak per poging. Live AdMob- en Play-declaraties, providerverwerking en publicatie blijven aparte controles.
 - `assets/style.css` en `assets/icon.png`: lokale stijlen en bestaand K2-appicoon. Het naamlogo naast het icoon volgt `ApertoirWordmark` uit de app: Outfit 500, gedraaide e en gouden i met schuin streepje. Ook de voettekst gebruikt het naamlogo.
 - `assets/fonts/`: hetzelfde lokale Outfit-lettertype als in de app, met bijbehorende SIL Open Font License. Geen externe fontaanvraag.
 - `.nojekyll`: gewone statische bestanden, geen buildstap nodig.
@@ -69,3 +69,7 @@ Zes V3-schermen in drie kolommen op desktop, twee op tablet en één op mobiel. 
 ### Beschikbaarheid — productievoorbereiding 20 december 2026
 
 Op verzoek van gebruiker zijn de Google Groups- en closed-testaanmeldlinks en de iOS-vermelding uit de homepage verwijderd. Eén Google Play-storelink (`nl.apertoir.free`); de site vermeldt expliciet dat de publieke download nog niet beschikbaar is en de listing tot lancering beperkt toegankelijk kan zijn. Ook hero en feedbacktekst afgestemd. Privacyverklaring, app-ads.txt, testtracks en appcode ongewijzigd.
+
+## Openbare release — 22 december 2026
+
+Apertoir Free 0.2.8+15 is volgens Play Console beschikbaar op Google Play in 177 landen/regio’s. Homepage en NL/EN-privacyverklaring bijgewerkt voor de publieke release en de gastproef (één leesmoment en één quiz; daarna gratis account om meer te starten). De galerij blijft screenshots van versie 0.2.7 tonen, zoals vermeld. Geen wijziging aan appcode, app-ads.txt of gegevensverwerking.
