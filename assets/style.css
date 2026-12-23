@@ -67,7 +67,7 @@
 .concept-example p+p{margin-top:10px}
 .example-note{font-size:.8rem}
 .guest-feedback{grid-column:1/-1}
-.test-link{display:block;text-decoration:none;background:var(--bg);color:var(--ink);overflow-wrap:anywhere}
+.test-link{display:block;text-decoration:none;background:var(--bg);color:var(--ink);overflow-wrap:anywhere;border-left:4px solid var(--gold)}
 .test-link:hover{border-color:var(--purple);color:var(--purple)}
 .test-link span{font-size:1.05rem}
 .test-link strong{margin-top:4px}
